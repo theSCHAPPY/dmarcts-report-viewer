@@ -124,7 +124,7 @@ function html ($domains = array(), $orgs = array(), $periods = array() ) {
 	// 	Period select
 	// 	--------------------------------------------------------------------------
 	if ( count( $periods ) > 0 ) {
-		$html[] = "<div class='options'><span class='optionlabel'>Month:</span><br>";
+		$html[] = "<div class='options'><span class='optionlabel'>Period:</span><br>";
 		$html[] = "<select class='x-css' name=\"Period\" id=\"selPeriod\" onchange=\"showReportlist('tls')\">";
 		$html[] = "<option value=\"all\"" . ($cookie_options['Period'] ? "" : " selected=\"selected\"") . ">[all]</option>";
 
